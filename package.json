@@ -64,8 +64,8 @@
     "vitest": "catalog:"
   },
   "overrides": {
-    "@effect/platform-node-shared": "4.1.4",
-    "@effect/sql-d1": "4.1.4",
+    "@effect/platform-node-shared": "4.2.0",
+    "@effect/sql-d1": "4.2.0",
     "@emnapi/runtime": "1.11.3",
     "esbuild": "0.28.2",
     "shell-quote": "1.12.0",
