@@ -1,5 +1,11 @@
 # web
 
+## 0.2.9
+
+### Patch Changes
+
+- 2914899: Deploy the extension documentation with Alchemy beta.88 and Effect 4.2.
+
 ## 0.2.8
 
 ### Patch Changes
