@@ -1,21 +1,15 @@
-import { createPublicKey } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import { defineConfig } from "wxt";
 
-const extractManifestKey = (pem: string): string =>
-  createPublicKey(pem)
-    .export({ format: "pem", type: "spki" })
-    .replaceAll("-----BEGIN PUBLIC KEY-----", "")
-    .replaceAll("-----END PUBLIC KEY-----", "")
-    .replaceAll(/\s+/gu, "");
+import { deriveChromeExtensionKey } from "../../scripts/chrome-extension-key";
 
 const loadManifestKey = (): string | undefined => {
   const environmentKey = process.env.WXT_CHROME_KEY;
 
   if (environmentKey !== undefined && environmentKey.length > 0) {
-    return extractManifestKey(environmentKey);
+    return deriveChromeExtensionKey(environmentKey).manifestKey;
   }
 
   const keyPath = path.resolve("key.pem");
@@ -24,7 +18,7 @@ const loadManifestKey = (): string | undefined => {
     return undefined;
   }
 
-  return extractManifestKey(readFileSync(keyPath, "utf-8"));
+  return deriveChromeExtensionKey(readFileSync(keyPath, "utf-8")).manifestKey;
 };
 
 export default defineConfig({
