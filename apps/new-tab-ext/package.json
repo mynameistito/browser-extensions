@@ -48,14 +48,14 @@
     "postinstall": "bun ../../scripts/run-wxt.ts prepare"
   },
   "dependencies": {
-    "effect": "4.2.0",
+    "effect": "4.2.1",
     "react": "catalog:",
     "react-dom": "catalog:"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.12",
+    "@testing-library/user-event": "^14.6.15",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
     "@vitest/coverage-v8": "catalog:",
@@ -63,9 +63,9 @@
     "happy-dom": "catalog:",
     "react-grab": "^0.2.0",
     "tailwindcss": "catalog:",
-    "vite": "^8.3.8",
+    "vite": "^8.4.4",
     "vitest": "catalog:",
-    "web-ext": "^10.8.0",
+    "web-ext": "^10.10.0",
     "wxt": "catalog:"
   }
 }
