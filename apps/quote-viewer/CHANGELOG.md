@@ -1,5 +1,11 @@
 # quote-viewer
 
+## 0.2.21
+
+### Patch Changes
+
+- [`7ad864b`](https://github.com/mynameistito/browser-extensions/commit/7ad864b): Keep the Grok icon aligned with the other post actions when the quote button is visible.
+
 ## 0.2.20
 
 ### Patch Changes
