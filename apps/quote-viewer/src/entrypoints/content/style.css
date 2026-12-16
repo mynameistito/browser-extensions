@@ -2,6 +2,11 @@
   display: none !important;
 }
 
+/* Grok stays top-aligned when our button makes the action row taller. */
+[role="group"]:has(> .quoted-tweets-container) {
+  align-items: center;
+}
+
 .quoted-tweets-container {
   display: flex;
   justify-content: center;
