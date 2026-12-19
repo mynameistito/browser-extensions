@@ -32,8 +32,7 @@ jobs:
         with:
           version-script: bun run version
           create-github-releases: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build and publish GitHub Release
         if: steps.changesets.outputs['has-changesets'] == 'false'
