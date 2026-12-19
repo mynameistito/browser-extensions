@@ -51,7 +51,7 @@ scripts/    Shared Node/Bun release, WXT, Changeset, and signing-key utilities
 
 ## CONVENTIONS
 
-- Use Bun (`bun@1.4.2`) and workspace scripts; app dependencies and check scripts are not uniform.
+- Use Bun (`bun@1.5.0`) and workspace scripts; app dependencies and check scripts are not uniform.
 - `apps/web` is not a WXT extension. Keep it out of WXT preparation and extension ZIP releases; its deploy workflow is `.github/workflows/deploy-web.yml`.
 - All app TypeScript configs inherit strict compiler options from the root baseline.
 - WXT source roots differ: some apps use package-root `entrypoints/`, others use `src/entrypoints/`. Follow the app's `wxt.config.ts`; do not relocate files based on another app.

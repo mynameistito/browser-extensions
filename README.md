@@ -89,7 +89,7 @@ Extension and root typechecks use `tsrs`. TypeScript 6 remains installed for too
 
 The pinned `tsrs` release provides a Windows x64 binary but no native Windows ARM64 binary, so native Windows ARM64 typechecks are not available with this toolchain.
 
-The web site and the pinned `alchemy-deploy` v4.0.3 action use Alchemy beta.88. Default Cloudflare previews and cleanup require the shared v9 state store. For a rollback, restore the previous application changes on a branch that retains the beta.88 deployment dependencies.
+The web site and the pinned `alchemy-deploy` v4.0.4 action use Alchemy beta.88. Default Cloudflare previews and cleanup require the shared v9 state store. For a rollback, restore the previous application changes on a branch that retains the beta.88 deployment dependencies.
 
 ## Release secrets
 

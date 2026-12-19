@@ -30,14 +30,14 @@ jobs:
           fetch-depth: ${{ matrix.task == 'test' && '0' || '1' }}
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
         with:
-          bun-version: 1.4.2
+          bun-version: 1.5.0
       - name: Cache Bun downloads
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.bun/install/cache
-          key: bun-${{ runner.os }}-1.4.2-${{ hashFiles('bun.lock') }}
+          key: bun-${{ runner.os }}-1.5.0-${{ hashFiles('bun.lock') }}
           restore-keys: |
-            bun-${{ runner.os }}-1.4.2-
+            bun-${{ runner.os }}-1.5.0-
       - run: bun install --frozen-lockfile
       - name: Prepare WXT types
         if: matrix.task != 'build'
