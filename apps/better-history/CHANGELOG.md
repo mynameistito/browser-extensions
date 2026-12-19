@@ -1,5 +1,11 @@
 # better-history
 
+## 8.0.10
+
+### Patch Changes
+
+- e72d926: Update React Query, Lucide icons and virtualized list dependencies.
+
 ## 8.0.9
 
 ### Patch Changes

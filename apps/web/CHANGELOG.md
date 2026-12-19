@@ -1,5 +1,11 @@
 # web
 
+## 0.2.10
+
+### Patch Changes
+
+- e72d926: Update the documentation site to Blume 2.3.2.
+
 ## 0.2.9
 
 ### Patch Changes
